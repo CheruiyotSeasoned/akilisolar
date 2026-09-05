@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+@theme {
+  /* Mint family — the pale green panels from the Greenbacked reference */
+  --color-mint-50: #f2fcf5;
+  --color-mint-100: #dcf8e4;
+  --color-mint-200: #b7f0c8;
+  --color-mint-300: #93e6ac;
+
+  /* Brand greens */
+  --color-brand-400: #34c26a;
+  --color-brand-500: #16a34a;
+  --color-brand-600: #10823b;
+  --color-brand-700: #0b632d;
+
+  /* Auron's high-voltage lime accent */
+  --color-lime-accent: #7be24e;
+
+  /* Logo chartreuse — the green in the AkiliSolar mark */
+  --color-logo: #8ce600;
+
+  /* Deep forest — footer, dark cards, hero overlay */
+  --color-forest-700: #143d27;
+  --color-forest-800: #10301e;
+  --color-forest-900: #0a2015;
+
+  --color-ink: #0a1f14;
+  --color-cream: #eef1ec;
+
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+
+  --radius-card: 1.75rem;
+
+  --animate-marquee: marquee 40s linear infinite;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection {
+    background-color: var(--color-mint-200);
+    color: var(--color-ink);
+  }
+}
+
+@layer utilities {
+  /* Tight, oversized display type used by both reference designs */
+  .display {
+    font-weight: 700;
+    letter-spacing: -0.035em;
+    line-height: 0.98;
+  }
+
+  .shell {
+    margin-inline: auto;
+    width: 100%;
+    max-width: 78rem;
+    padding-inline: 1.25rem;
+  }
+
+  @media (min-width: 768px) {
+    .shell {
+      padding-inline: 2rem;
+    }
+  }
+
+  /* Scroll-in reveal, progressively enhanced by IntersectionObserver */
+  .reveal {
+    opacity: 0;
+    transform: translateY(22px);
+    transition:
+      opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .animate-marquee {
+    animation: none;
+  }
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <title>AkiliSolar</title>
+  <defs>
+    <clipPath id="disc">
+      <circle cx="50" cy="50" r="42" />
+    </clipPath>
+  </defs>
+
+  <!-- Bolt tips that overshoot the disc -->
+  <path d="M78 1 44 46h16L22 99l34-45H40Z" fill="#8CE600" />
+
+  <!-- Disc -->
+  <circle cx="50" cy="50" r="42" fill="#8CE600" />
+
+  <!-- Bolt knocked out of the disc -->
+  <path d="M78 1 44 46h16L22 99l34-45H40Z" fill="#fff" clip-path="url(#disc)" />
+
+  <!-- Chain-link S -->
+  <g fill="none" stroke-linecap="round">
+    <path
+      d="M65 33c-8-8-23-6-27 4s6 16 14 21c10 5 16 12 12 21s-18 10-26 3"
+      stroke="#fff"
+      stroke-width="13"
+    />
+    <path
+      d="M65 33c-8-8-23-6-27 4s6 16 14 21c10 5 16 12 12 21s-18 10-26 3"
+      stroke="#8CE600"
+      stroke-width="2.4"
+    />
+  </g>
+</svg>
