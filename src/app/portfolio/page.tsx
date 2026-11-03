@@ -8,7 +8,7 @@ import { featuredProject, projectCategories, trackRecord } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Our Portfolio",
   description:
-    "Residential, commercial and industrial solar projects delivered by AkiliSolar across Kenya.",
+    "Residential, commercial and industrial solar projects delivered by Chagika across Kenya.",
 };
 
 export default function PortfolioPage() {

@@ -165,7 +165,7 @@ export default function ChagikaPage() {
                 {chagika.founder}
               </p>
               <p className="mt-1 text-sm text-forest-800/60">
-                Project Lead &amp; Founder, AkiliSolar
+                Project Lead &amp; Founder, Chagika
               </p>
             </div>
           </div>

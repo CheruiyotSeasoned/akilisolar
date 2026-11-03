@@ -133,7 +133,7 @@ export default function Footer() {
             className="display select-none text-[15vw] leading-[0.8] text-white/[0.07] lg:text-[10rem]"
             aria-hidden
           >
-            AKILISOLAR
+            CHAGIKA
           </p>
         </div>
 

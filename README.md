@@ -1,6 +1,6 @@
-# AkiliSolar
+# Chagika
 
-Solar and clean-energy site for AkiliSolar (Nairobi, Kenya), built with Next.js 15
+Solar and clean-energy site for Chagika (Nairobi, Kenya), built with Next.js 15
 (App Router), React 19 and Tailwind CSS v4.
 
 All site copy was carried over from the previous site at
@@ -74,8 +74,9 @@ Commons also has strong Kenya-specific shots (`Solar Installation in Kenya`,
 better fit for the brand but carry attribution and share-alike obligations, so
 they are deliberately not used here — add them only with a visible credit.
 
-`akilisolar.png` is the supplied brand lockup. Its "Akili" wordmark is white, so
-`Wordmark` places it on a dark chip when rendered on light surfaces.
+`chagika-logo.jpg` is the supplied brand lockup (green on white), so `Wordmark`
+places it on a white chip on dark surfaces such as the header. The favicon
+([`src/app/icon.png`](src/app/icon.png)) is the emblem cropped from it.
 
 The Chagika launch video is embedded from YouTube via
 [`YouTubeEmbed`](src/components/YouTubeEmbed.tsx), which uses
@@ -83,7 +84,7 @@ The Chagika launch video is embedded from YouTube via
 
 ## Notes before going live
 
-- **Brand vs. domain.** The site now trades as **AkiliSolar**, but the contact
+- **Brand vs. domain.** The site now trades as **Chagika**, but the contact
   details carried over from the old site are still on the `akilinova.co.ke`
   domain (`info@akilinova.co.ke`), and `metadataBase` in
   [`src/app/layout.tsx`](src/app/layout.tsx) still points at

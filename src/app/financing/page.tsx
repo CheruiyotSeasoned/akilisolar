@@ -143,7 +143,7 @@ export default function FinancingPage() {
               />
               <p className="mt-6 text-sm leading-relaxed text-forest-800/70">
                 Send your pay slips, bank statements, ID and KRA PIN through our
-                secure gateway. AkiliSolar clients get fast-tracked processing and
+                secure gateway. Chagika clients get fast-tracked processing and
                 quick approval, with up to 100% of the project cost financed by
                 the bank.
               </p>

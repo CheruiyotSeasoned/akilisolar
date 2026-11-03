@@ -6,7 +6,7 @@ import { company, team } from "@/lib/content";
 export const metadata: Metadata = {
   title: "The Team",
   description:
-    "The engineers, technicians and sales team behind AkiliSolar's solar installations.",
+    "The engineers, technicians and sales team behind Chagika's solar installations.",
 };
 
 const departments = [

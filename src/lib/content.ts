@@ -1,8 +1,8 @@
 // All copy sourced from the previous site (akili-nova-solar.vercel.app), which
-// traded as AkiliNova. The brand is now AkiliSolar; contact details are unchanged.
+// traded as AkiliNova. The brand is now Chagika; contact details are unchanged.
 
 export const company = {
-  name: "AkiliSolar",
+  name: "Chagika",
   altName: "AkiliWatt",
   tagline:
     "Powering progress through intelligent, scalable solar engineering solutions tailored for modern energy independence.",
@@ -21,7 +21,7 @@ export const company = {
   address: "Luther Plaza, Nyerere Rd, Nairobi, Kenya",
   shortAddress: "Nairobi, Kenya — Luther Plaza",
   hours: "Available 8:00 AM - 5:00 PM",
-  copyright: "© 2026 AkiliSolar. All Rights Reserved.",
+  copyright: "© 2026 Chagika. All Rights Reserved.",
 };
 
 export const heroStats = [
@@ -291,7 +291,7 @@ export const financing = {
     },
     {
       title: "Quick Approval",
-      body: "Fast-tracked processing for AkiliSolar clients.",
+      body: "Fast-tracked processing for Chagika clients.",
     },
     {
       title: "100% Financing",
@@ -417,7 +417,7 @@ export const chagika = {
   ],
   story: [
     "Chagika started from a simple observation: a phone is how most people in Nairobi bank, work and get home — and running flat in town leaves you stuck. The usual fix is to hand your phone to a shop and hope, or to pay for grid power that is not always there.",
-    "Founded by Emmanuel Murunga, who also leads AkiliSolar, the project set out to embrace renewable energy and put a charging point where people already are. The booths are medium-sized, seat up to six, and carry a triangular roof of solar panels that powers the sockets beneath the seats.",
+    "Founded by Emmanuel Murunga, the project set out to embrace renewable energy and put a charging point where people already are. The booths are medium-sized, seat up to six, and carry a triangular roof of solar panels that powers the sockets beneath the seats.",
     "The first booth launched in Dagoretti, Nairobi, on 9 September 2023. With a site at Uhuru Park prepared, the plan is to secure further space from Nairobi County and expand across the city, and then to other counties.",
   ],
   expansion:
@@ -488,7 +488,7 @@ export const news = {
       date: "Feb 26",
       image: "/images/solar-rows-sky.jpg",
       excerpt:
-        "AkiliSolar on the floor at the region's largest gathering of solar engineers, distributors and policy makers.",
+        "Chagika on the floor at the region's largest gathering of solar engineers, distributors and policy makers.",
     },
     {
       title: "Seven Forks Solar",

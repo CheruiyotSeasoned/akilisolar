@@ -8,7 +8,7 @@ import { company, products, shopCategories, shopFeatured } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Shop",
   description:
-    "Find solar hardware — panels, inverters, lithium storage and pumping kits from AkiliSolar.",
+    "Find solar hardware — panels, inverters, lithium storage and pumping kits from Chagika.",
 };
 
 export default function ShopPage() {

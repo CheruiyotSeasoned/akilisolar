@@ -16,21 +16,21 @@ const primary = [
   { label: "News", href: "/news" },
 ];
 
-export function Wordmark({ tone = "light" }: { tone?: "light" | "dark" }) {
+export function Wordmark({ surface = "dark" }: { surface?: "dark" | "light" }) {
   return (
     <Link
       href="/"
-      aria-label="AkiliSolar home"
-      // The wordmark's "Akili" is white, so on light surfaces it sits on a dark chip.
+      aria-label="Chagika home"
+      // The lockup is green on white, so on dark surfaces it sits on a white chip.
       className={`inline-flex items-center ${
-        tone === "dark" ? "rounded-2xl bg-forest-800 px-4 py-2.5" : ""
+        surface === "dark" ? "rounded-2xl bg-white px-3 py-1" : ""
       }`}
     >
       <Image
-        src="/images/akilisolar.png"
-        alt="AkiliSolar"
-        width={1246}
-        height={386}
+        src="/images/chagika-logo.jpg"
+        alt="Chagika — Powering Kenya's Digital Agenda"
+        width={1600}
+        height={533}
         priority
         className="h-10 w-auto sm:h-12"
       />

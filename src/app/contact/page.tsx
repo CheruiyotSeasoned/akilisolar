@@ -5,7 +5,7 @@ import { company, contactServices } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Contact Us",
-  description: `Talk to AkiliSolar — ${company.address}. ${company.phone}.`,
+  description: `Talk to Chagika — ${company.address}. ${company.phone}.`,
 };
 
 const details = [

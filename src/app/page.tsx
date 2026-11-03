@@ -109,7 +109,7 @@ export default function HomePage() {
       <section className="shell py-24 sm:py-32">
         <div className="grid gap-12 lg:grid-cols-2 lg:gap-20">
           <div className="reveal">
-            <Eyebrow>About AkiliSolar</Eyebrow>
+            <Eyebrow>About Chagika</Eyebrow>
             <SplitHeading
               lead="Powering a"
               accent="Cleaner,"
@@ -251,7 +251,7 @@ export default function HomePage() {
       <section className="bg-forest-900 py-24 sm:py-32">
         <div className="shell">
           <div className="max-w-2xl reveal">
-            <Eyebrow tone="light">Why AkiliSolar</Eyebrow>
+            <Eyebrow tone="light">Why Chagika</Eyebrow>
             <SplitHeading
               lead="Engineering a"
               accent="Greener"

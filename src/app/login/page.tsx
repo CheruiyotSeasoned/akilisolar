@@ -27,7 +27,7 @@ export default function LoginPage() {
       <div className="mx-auto w-full max-w-md">
         <div className="rounded-card bg-white p-9 shadow-2xl shadow-forest-900/30 sm:p-11">
           <div className="[&_a]:pointer-events-none">
-            <Wordmark tone="dark" />
+            <Wordmark surface="light" />
           </div>
 
           <h1 className="display mt-8 text-3xl text-ink">Portal Login</h1>

@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { company, surveyOptions } from "@/lib/content";
 
-export const OPEN_SURVEY_EVENT = "akilisolar:open-survey";
+export const OPEN_SURVEY_EVENT = "chagika:open-survey";
 
 /** Fire from anywhere on the client to open the survey dialog. */
 export function openSurveyDialog() {

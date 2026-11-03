@@ -6,7 +6,7 @@ import { company } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Careers",
-  description: `Join AkiliSolar. ${company.mission}`,
+  description: `Join Chagika. ${company.mission}`,
 };
 
 const roles = [
@@ -87,7 +87,7 @@ export default function CareerPage() {
         <div className="grid gap-4 lg:grid-cols-[1.2fr_1fr]">
           <Photo
             src="/images/team-desk.jpg"
-            alt="The AkiliSolar team at work"
+            alt="The Chagika team at work"
             className="reveal min-h-72 rounded-card lg:min-h-full"
             sizes="(min-width: 1024px) 55vw, 100vw"
           />
