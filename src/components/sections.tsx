@@ -23,7 +23,7 @@ export function PageHero({
       {/* Faded solar-farm backdrop, consistent across every page */}
       <Photo
         src={image}
-        alt=""
+        alt={`${eyebrow} — ${company.name} solar installation`}
         className="absolute inset-0 -z-10 opacity-55"
         sizes="100vw"
         priority
@@ -71,7 +71,7 @@ export function CtaBand({
       <div className="relative isolate overflow-hidden rounded-[2rem] bg-forest-900 px-7 py-16 sm:px-14 sm:py-24">
         <Photo
           src="/images/solar-rows-sky.jpg"
-          alt=""
+          alt="Rows of solar panels under an open sky"
           className="absolute inset-0 -z-10 opacity-30"
           sizes="100vw"
         />

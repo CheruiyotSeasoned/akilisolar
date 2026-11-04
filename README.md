@@ -84,7 +84,7 @@ The Chagika launch video is embedded from YouTube via
 
 ## SEO
 
-- The site URL defaults to `https://chagika.co.ke` ([`src/lib/seo.ts`](src/lib/seo.ts));
+- The site URL defaults to `https://www.chagika.co.ke` ([`src/lib/seo.ts`](src/lib/seo.ts));
   set `NEXT_PUBLIC_SITE_URL` to override it for previews or a domain change.
 - Every page builds its metadata with `pageMeta()`, which sets the canonical URL
   and Open Graph / Twitter tags. Use it for new pages.
@@ -96,7 +96,7 @@ The Chagika launch video is embedded from YouTube via
 
 ## Notes before going live
 
-- **Contact email.** The site lives at `chagika.co.ke`, but the contact email
+- **Contact email.** The site lives at `www.chagika.co.ke`, but the contact email
   carried over from the old site is still `info@akilinova.co.ke` (in
   [`src/lib/content.ts`](src/lib/content.ts)). Update it once a Chagika mailbox exists.
 - **Forms are markup only.** The contact, newsletter and portal login forms have

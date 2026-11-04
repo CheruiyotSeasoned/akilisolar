@@ -70,7 +70,7 @@ export default function HomePage() {
             {/* Solar plant imagery sits behind the feature panel rather than a flat fill */}
             <Photo
               src="/images/solar-rows-sky.jpg"
-              alt=""
+              alt="Commercial solar array installed by Chagika"
               className="absolute inset-0 -z-10"
               sizes="(min-width: 1024px) 80vw, 100vw"
             />

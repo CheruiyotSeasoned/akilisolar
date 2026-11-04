@@ -21,7 +21,7 @@ export default function LegalPage({ doc }: { doc: LegalDoc }) {
             <div className="mb-8 overflow-hidden rounded-card">
               <Photo
                 src="/images/office-view.jpg"
-                alt=""
+                alt="Chagika office in Nairobi"
                 className="aspect-4/3"
                 sizes="(min-width: 1024px) 25vw, 100vw"
               />

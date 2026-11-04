@@ -197,14 +197,14 @@ export default function AboutPage() {
 
           <div className="mt-14 grid gap-3 sm:grid-cols-3">
             {[
-              "/images/profile-array-walk.jpg",
-              "/images/profile-roof-carry.jpg",
-              "/images/profile-install-dusk.jpg",
-            ].map((src) => (
+              ["/images/profile-array-walk.jpg", "Engineers walking a solar array on site"],
+              ["/images/profile-roof-carry.jpg", "Technicians carrying a solar module"],
+              ["/images/profile-install-dusk.jpg", "Solar mounting structure work at dusk"],
+            ].map(([src, alt]) => (
               <Photo
                 key={src}
                 src={src}
-                alt=""
+                alt={alt}
                 className="reveal aspect-4/3 rounded-card"
                 sizes="(min-width: 640px) 33vw, 100vw"
               />

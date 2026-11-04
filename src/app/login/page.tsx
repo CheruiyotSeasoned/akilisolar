@@ -18,7 +18,7 @@ export default function LoginPage() {
     <section className="relative isolate min-h-screen overflow-hidden bg-forest-900 px-4 pb-16 pt-28">
       <Photo
         src="/images/hero-solar-farm.jpg"
-        alt=""
+        alt="Solar farm in Kenya"
         className="absolute inset-0 -z-10 opacity-25"
         sizes="100vw"
         priority

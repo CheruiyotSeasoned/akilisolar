@@ -15,7 +15,8 @@ const jakarta = Plus_Jakarta_Sans({
   variable: "--font-jakarta",
 });
 
-const defaultTitle = `${company.name} — Solar Installation & Clean Energy Engineering in Kenya`;
+// Kept under ~580px so search results show it without truncation.
+const defaultTitle = `${company.name} — Solar Installation & Clean Energy in Kenya`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

@@ -3,7 +3,9 @@ import { company } from "./content";
 
 // Override with NEXT_PUBLIC_SITE_URL for previews or a domain change.
 export const siteUrl = (
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://chagika.co.ke"
+  // www is the primary host: Vercel redirects the bare domain to it, so
+  // canonicals must use www or they point at a redirect.
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.chagika.co.ke"
 ).replace(/\/$/, "");
 
 export const keywords = [

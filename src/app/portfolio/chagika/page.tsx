@@ -20,7 +20,7 @@ export default function ChagikaPage() {
       <section className="relative isolate flex min-h-[70vh] items-end overflow-hidden pb-14 pt-40 sm:pb-20">
         <Photo
           src="/images/panels-on-grass.jpg"
-          alt=""
+          alt="Solar panels on grass, as used on Chagika Booths"
           className="absolute inset-0 -z-10"
           sizes="100vw"
           priority
