@@ -3,11 +3,13 @@ import Photo from "@/components/Photo";
 import { CtaBand, PageHero } from "@/components/sections";
 import { ArrowButton, Eyebrow, SplitHeading } from "@/components/ui";
 import { company } from "@/lib/content";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Careers",
+export const metadata: Metadata = pageMeta({
+  path: "/career",
+  title: "Careers in Solar Engineering",
   description: `Join Chagika. ${company.mission}`,
-};
+});
 
 const roles = [
   {

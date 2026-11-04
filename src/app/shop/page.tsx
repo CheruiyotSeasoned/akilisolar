@@ -4,12 +4,13 @@ import { ArrowBadge, ArrowButton, Eyebrow, SplitHeading } from "@/components/ui"
 import { ProductCard } from "@/components/FeaturedSolutions";
 import SurveyTrigger from "@/components/SurveyTrigger";
 import { company, products, shopCategories, shopFeatured } from "@/lib/content";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Shop",
-  description:
-    "Find solar hardware — panels, inverters, lithium storage and pumping kits from Chagika.",
-};
+export const metadata: Metadata = pageMeta({
+  path: "/shop",
+  title: "Solar Panels, Inverters & Batteries",
+  description: "Find solar hardware — panels, inverters, lithium storage and pumping kits from Chagika.",
+});
 
 export default function ShopPage() {
   return (

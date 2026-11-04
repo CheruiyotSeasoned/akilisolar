@@ -4,11 +4,13 @@ import { CtaBand, PageHero } from "@/components/sections";
 import { ArrowBadge, Eyebrow, SplitHeading } from "@/components/ui";
 import { company } from "@/lib/content";
 import { legalDocs } from "@/lib/legal";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
+  path: "/legal",
   title: "Legal & Policies",
   description: `Terms, privacy, warranty, returns, safety and environmental policies for ${company.name}.`,
-};
+});
 
 export default function LegalIndexPage() {
   return (

@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import FeaturedSolutions from "@/components/FeaturedSolutions";
 import Gallery from "@/components/Gallery";
@@ -15,6 +16,11 @@ import {
   solutions,
   trackRecord,
 } from "@/lib/content";
+
+// Title and social tags come from the root layout defaults.
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 export default function HomePage() {
   return (

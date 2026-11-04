@@ -3,11 +3,13 @@ import Photo from "@/components/Photo";
 import { CtaBand, PageHero } from "@/components/sections";
 import { Eyebrow, SplitHeading } from "@/components/ui";
 import { commercial } from "@/lib/content";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Commercial & Industrial Systems",
+export const metadata: Metadata = pageMeta({
+  path: "/commercial",
+  title: "Commercial & Industrial Solar in Kenya",
   description: commercial.intro,
-};
+});
 
 export default function CommercialPage() {
   return (

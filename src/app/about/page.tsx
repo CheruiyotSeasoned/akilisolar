@@ -12,11 +12,13 @@ import {
   standards,
   trackRecord,
 } from "@/lib/content";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Company Profile",
+export const metadata: Metadata = pageMeta({
+  path: "/about",
+  title: "About Us — Solar Engineers in Nairobi",
   description: company.about,
-};
+});
 
 const process = [
   {

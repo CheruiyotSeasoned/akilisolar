@@ -2,12 +2,13 @@ import type { Metadata } from "next";
 import { CtaBand, PageHero } from "@/components/sections";
 import { Eyebrow, SplitHeading } from "@/components/ui";
 import { company, team } from "@/lib/content";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "The Team",
-  description:
-    "The engineers, technicians and sales team behind Chagika's solar installations.",
-};
+export const metadata: Metadata = pageMeta({
+  path: "/team",
+  title: "Our Team of Solar Engineers",
+  description: "The engineers, technicians and sales team behind Chagika's solar installations.",
+});
 
 const departments = [
   "Executive Leadership",

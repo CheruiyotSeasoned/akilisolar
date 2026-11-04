@@ -2,11 +2,13 @@ import type { Metadata } from "next";
 import { PageHero } from "@/components/sections";
 import { Eyebrow, SplitHeading } from "@/components/ui";
 import { company, contactServices } from "@/lib/content";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Contact Us",
+export const metadata: Metadata = pageMeta({
+  path: "/contact",
+  title: "Contact Us — Nairobi Solar Installers",
   description: `Talk to Chagika — ${company.address}. ${company.phone}.`,
-};
+});
 
 const details = [
   { label: "Headquarters", value: company.address },

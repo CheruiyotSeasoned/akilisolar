@@ -82,13 +82,23 @@ The Chagika launch video is embedded from YouTube via
 [`YouTubeEmbed`](src/components/YouTubeEmbed.tsx), which uses
 `youtube-nocookie.com` so viewers are not tracked before pressing play.
 
+## SEO
+
+- The site URL defaults to `https://chagika.co.ke` ([`src/lib/seo.ts`](src/lib/seo.ts));
+  set `NEXT_PUBLIC_SITE_URL` to override it for previews or a domain change.
+- Every page builds its metadata with `pageMeta()`, which sets the canonical URL
+  and Open Graph / Twitter tags. Use it for new pages.
+- [`robots.ts`](src/app/robots.ts) and [`sitemap.ts`](src/app/sitemap.ts) generate
+  `/robots.txt` and `/sitemap.xml`. Add new routes to the sitemap list.
+- The root layout emits `LocalBusiness` JSON-LD (name, logo, phone, address).
+- `/login` is `noindex` and excluded from the sitemap.
+- The social share card is `public/images/og-image.png` (1200×630).
+
 ## Notes before going live
 
-- **Brand vs. domain.** The site now trades as **Chagika**, but the contact
-  details carried over from the old site are still on the `akilinova.co.ke`
-  domain (`info@akilinova.co.ke`), and `metadataBase` in
-  [`src/app/layout.tsx`](src/app/layout.tsx) still points at
-  `https://akilinova.co.ke`. Update these if the domain is changing too.
+- **Contact email.** The site lives at `chagika.co.ke`, but the contact email
+  carried over from the old site is still `info@akilinova.co.ke` (in
+  [`src/lib/content.ts`](src/lib/content.ts)). Update it once a Chagika mailbox exists.
 - **Forms are markup only.** The contact, newsletter and portal login forms have
   no submit handler or backend wired up yet.
 - **Legal copy is placeholder.** `/policy` and `/terms` are drafted templates and

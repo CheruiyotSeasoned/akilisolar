@@ -5,11 +5,13 @@ import YouTubeEmbed from "@/components/YouTubeEmbed";
 import { CtaBand } from "@/components/sections";
 import { ArrowButton, Eyebrow, SplitHeading } from "@/components/ui";
 import { chagika } from "@/lib/content";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Chagika Booths",
+export const metadata: Metadata = pageMeta({
+  path: "/portfolio/chagika",
+  title: "Chagika Booths — Solar Phone Charging",
   description: chagika.summary,
-};
+});
 
 export default function ChagikaPage() {
   return (

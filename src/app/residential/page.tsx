@@ -4,11 +4,13 @@ import SurveyTrigger from "@/components/SurveyTrigger";
 import { CtaBand, PageHero } from "@/components/sections";
 import { Eyebrow, SplitHeading } from "@/components/ui";
 import { residential } from "@/lib/content";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Residential Solar",
+export const metadata: Metadata = pageMeta({
+  path: "/residential",
+  title: "Residential Solar for Kenyan Homes",
   description: residential.intro,
-};
+});
 
 const steps = [
   {

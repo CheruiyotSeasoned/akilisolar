@@ -3,11 +3,13 @@ import Photo from "@/components/Photo";
 import { CtaBand, PageHero } from "@/components/sections";
 import { Eyebrow, SplitHeading } from "@/components/ui";
 import { news } from "@/lib/content";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Solar Pulse — News",
+export const metadata: Metadata = pageMeta({
+  path: "/news",
+  title: "Solar Pulse — Solar Energy News",
   description: news.intro,
-};
+});
 
 export default function NewsPage() {
   const [lead, ...rest] = news.posts;

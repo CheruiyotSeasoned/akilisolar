@@ -4,12 +4,13 @@ import ProjectGrid from "@/components/ProjectGrid";
 import { CtaBand, PageHero, StatGrid } from "@/components/sections";
 import { ArrowButton, Eyebrow, SplitHeading } from "@/components/ui";
 import { featuredProject, projectCategories, trackRecord } from "@/lib/content";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Our Portfolio",
-  description:
-    "Residential, commercial and industrial solar projects delivered by Chagika across Kenya.",
-};
+export const metadata: Metadata = pageMeta({
+  path: "/portfolio",
+  title: "Solar Projects Portfolio in Kenya",
+  description: "Residential, commercial and industrial solar projects delivered by Chagika across Kenya.",
+});
 
 export default function PortfolioPage() {
   return (

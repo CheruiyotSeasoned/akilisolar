@@ -4,11 +4,13 @@ import Photo from "@/components/Photo";
 import { CtaBand, PageHero } from "@/components/sections";
 import { ArrowButton, Eyebrow, SplitHeading } from "@/components/ui";
 import { financing } from "@/lib/content";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "KCB Solar Financing",
+export const metadata: Metadata = pageMeta({
+  path: "/financing",
+  title: "KCB Solar Financing & Loan Calculator",
   description: financing.intro,
-};
+});
 
 export default function FinancingPage() {
   return (

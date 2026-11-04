@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import LegalPage from "@/components/LegalPage";
 import { legalBySlug, nestedLegalDocs } from "@/lib/legal";
+import { pageMeta } from "@/lib/seo";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -13,7 +14,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { slug } = await params;
   const doc = legalBySlug[slug];
   if (!doc) return {};
-  return { title: doc.navLabel, description: doc.summary };
+  return pageMeta({ path: `/legal/${slug}`, title: doc.navLabel, description: doc.summary });
 }
 
 export default async function NestedLegalPage({ params }: Params) {

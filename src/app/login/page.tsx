@@ -7,6 +7,7 @@ import { company } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Portal Login",
   description: `Sign in to the ${company.name} client portal.`,
+  robots: { index: false, follow: true },
 };
 
 const fieldClass =
