@@ -31,7 +31,7 @@ export default function TeamPage() {
         title="The engineers behind"
         accent="the energy."
         intro={company.description}
-        image="/images/panels-field-clouds.jpg"
+        image="/images/team-roof-install.jpg"
         cta={{ label: "Join Us", href: "/career" }}
       />
 

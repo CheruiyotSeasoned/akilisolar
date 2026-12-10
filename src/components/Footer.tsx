@@ -119,8 +119,8 @@ export default function Footer() {
 
           <div className="relative min-h-64 lg:min-h-full">
             <Photo
-              src="/images/panels-field-clouds.jpg"
-              alt="Rooftop solar array at dusk"
+              src="/images/roof-rails-team.jpg"
+              alt="Chagika technicians fitting mounting rails on a rooftop"
               className="absolute inset-0"
               sizes="(min-width: 1024px) 40vw, 100vw"
             />

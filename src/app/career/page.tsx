@@ -61,7 +61,7 @@ export default function CareerPage() {
         title="Build the region's"
         accent="clean energy future."
         intro={company.mission}
-        image="/images/solar-rows-sky.jpg"
+        image="/images/team-roof-rails.jpg"
         cta={{ label: "Get in Touch", href: "/contact" }}
       />
 
@@ -88,8 +88,8 @@ export default function CareerPage() {
       <section className="shell pb-24 sm:pb-32">
         <div className="grid gap-4 lg:grid-cols-[1.2fr_1fr]">
           <Photo
-            src="/images/team-desk.jpg"
-            alt="The Chagika team at work"
+            src="/images/technician-wiring-batteries.jpg"
+            alt="Chagika technician wiring a battery bank on site"
             className="reveal min-h-72 rounded-card lg:min-h-full"
             sizes="(min-width: 1024px) 55vw, 100vw"
           />

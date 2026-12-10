@@ -39,7 +39,7 @@ export default function ResidentialPage() {
         title="Your Home, Powered by"
         accent="Intelligent Energy."
         intro={residential.intro}
-        image="/images/roof-install-sunset.jpg"
+        image="/images/home-heater-pv.jpg"
         cta={{ label: "Start Your Quote", href: "/contact" }}
       />
 
@@ -104,7 +104,7 @@ export default function ResidentialPage() {
       <section className="shell pb-24 sm:pb-32">
         <div className="grid gap-4 lg:grid-cols-[1fr_1.1fr]">
           <Photo
-            src="/images/roof-install-sunset.jpg"
+            src="/images/residential-rooftop.jpg"
             alt="Kenyan home with a rooftop solar installation"
             className="reveal min-h-80 rounded-card lg:min-h-full"
             sizes="(min-width: 1024px) 45vw, 100vw"

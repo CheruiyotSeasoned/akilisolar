@@ -70,8 +70,8 @@ export function CtaBand({
     <section className="px-3 pb-3 sm:px-5">
       <div className="relative isolate overflow-hidden rounded-[2rem] bg-forest-900 px-7 py-16 sm:px-14 sm:py-24">
         <Photo
-          src="/images/solar-rows-sky.jpg"
-          alt="Rows of solar panels under an open sky"
+          src="/images/commercial-roof-array.jpg"
+          alt="Rows of solar panels on a commercial rooftop"
           className="absolute inset-0 -z-10 opacity-30"
           sizes="100vw"
         />

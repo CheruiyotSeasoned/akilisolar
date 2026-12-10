@@ -19,7 +19,7 @@ export default function CommercialPage() {
         title="Tailored Solar Solutions for"
         accent="Commercial Excellence."
         intro={commercial.intro}
-        image="/images/solar-rows-sky.jpg"
+        image="/images/commercial-roof-array.jpg"
         cta={{ label: "Start Your Quote", href: "/contact" }}
       />
 
@@ -115,8 +115,8 @@ export default function CommercialPage() {
             </p>
           </div>
           <Photo
-            src="/images/agri-seedlings.jpg"
-            alt="Solar-powered irrigation on a farm"
+            src="/images/solar-pump.jpg"
+            alt="Solar-powered borehole pump ready for installation"
             className="reveal min-h-72 rounded-card lg:min-h-full"
             sizes="(min-width: 1024px) 45vw, 100vw"
           />

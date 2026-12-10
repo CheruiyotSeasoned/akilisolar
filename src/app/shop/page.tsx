@@ -20,7 +20,7 @@ export default function ShopPage() {
         title="Find Solar"
         accent="Hardware"
         intro={company.tagline}
-        image="/images/solar-rows-sky.jpg"
+        image="/images/stock-delivery.jpg"
         cta={{ label: "Talk to Sales", href: "/contact" }}
       />
 

@@ -20,7 +20,7 @@ export default function FinancingPage() {
         title="Solar Financing for"
         accent="Salaried Employees"
         intro={financing.intro}
-        image="/images/hero-solar-farm.jpg"
+        image="/images/rooftop-array-field.jpg"
         cta={{ label: "Access KCB Solar Finance", href: "/contact" }}
       />
 

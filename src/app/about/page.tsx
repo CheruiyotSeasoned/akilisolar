@@ -55,7 +55,7 @@ export default function AboutPage() {
         title="Driving the Solar"
         accent="Revolution in Kenya."
         intro={company.description}
-        image="/images/profile-panel-sunset.jpg"
+        image="/images/team-roof-rails.jpg"
         cta={{ label: "Start Your Quote", href: "/contact" }}
       />
 
@@ -104,8 +104,8 @@ export default function AboutPage() {
             </p>
           </div>
           <Photo
-            src="/images/profile-install-reach.jpg"
-            alt="Technician assembling a ground-mount solar array"
+            src="/images/panels-laid-out.jpg"
+            alt="Solar modules laid out on a roof before mounting"
             className="reveal min-h-72 rounded-card"
             sizes="(min-width: 1024px) 33vw, 100vw"
           />
@@ -197,9 +197,9 @@ export default function AboutPage() {
 
           <div className="mt-14 grid gap-3 sm:grid-cols-3">
             {[
-              ["/images/profile-array-walk.jpg", "Engineers walking a solar array on site"],
-              ["/images/profile-roof-carry.jpg", "Technicians carrying a solar module"],
-              ["/images/profile-install-dusk.jpg", "Solar mounting structure work at dusk"],
+              ["/images/technician-aligning-panel.jpg", "Technician setting a solar module into place"],
+              ["/images/technician-commissioning.jpg", "Technician commissioning a hybrid inverter and battery bank"],
+              ["/images/team-roof-install.jpg", "Chagika technicians fitting mounting brackets on a commercial roof"],
             ].map(([src, alt]) => (
               <Photo
                 key={src}
@@ -244,8 +244,8 @@ export default function AboutPage() {
           </div>
 
           <Photo
-            src="/images/profile-panel-check.jpg"
-            alt="Engineer inspecting a solar module"
+            src="/images/technician-panel-level.jpg"
+            alt="Engineer levelling a solar module during installation"
             className="reveal min-h-80 rounded-card lg:min-h-full"
             sizes="(min-width: 1024px) 33vw, 100vw"
           />

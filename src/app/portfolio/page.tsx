@@ -20,7 +20,7 @@ export default function PortfolioPage() {
         title="Engineering a"
         accent="Greener Future"
         intro="Residential backups, commercial grid-tie systems and industrial ground-mount arrays delivered across Kenya."
-        image="/images/wind-and-solar.jpg"
+        image="/images/heater-pv-roof-walk.jpg"
         cta={{ label: "Start Your Quote", href: "/contact" }}
       />
 

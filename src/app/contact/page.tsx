@@ -27,7 +27,7 @@ export default function ContactPage() {
         title="Let's put solar on"
         accent="your roof."
         intro={company.description}
-        image="/images/hero-solar-farm.jpg"
+        image="/images/tiled-roof-heater-pv.jpg"
       />
 
       <section className="shell py-24 sm:py-32">

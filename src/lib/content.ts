@@ -45,7 +45,7 @@ export const solutions = [
     blurb: "Slash your KPLC bills with smart home battery systems.",
     href: "/residential",
     image:
-      "/images/roof-install-sunset.jpg",
+      "/images/residential-rooftop.jpg",
   },
   {
     slug: "commercial",
@@ -53,7 +53,7 @@ export const solutions = [
     blurb: "Reliable power for factories and malls.",
     href: "/commercial",
     image:
-      "/images/solar-rows-sky.jpg",
+      "/images/commercial-roof-array.jpg",
   },
   {
     slug: "financing",
@@ -71,7 +71,7 @@ export const solutions = [
       "Solar-powered irrigation and greenhouse systems for modern, efficient farming.",
     href: "/commercial",
     image:
-      "/images/agri-seedlings.jpg",
+      "/images/solar-pump.jpg",
   },
   {
     slug: "maintenance",
@@ -79,7 +79,7 @@ export const solutions = [
     blurb: "Long-term monitoring and maintenance that protects your yield.",
     href: "/contact",
     image:
-      "/images/installer-hands.jpg",
+      "/images/technician-commissioning.jpg",
   },
 ];
 
@@ -155,18 +155,26 @@ export const partners = [
 
 /** Site-wide photo gallery. */
 export const gallery = [
-  { src: "/images/profile-install-reach.jpg", caption: "Ground-mount array assembly" },
-  { src: "/images/profile-roof-install.jpg", caption: "Rooftop installation" },
-  { src: "/images/profile-panel-sunset.jpg", caption: "Commissioning at dusk" },
-  { src: "/images/profile-africa-install.jpg", caption: "Community installation" },
-  { src: "/images/profile-array-build.jpg", caption: "Array under construction" },
-  { src: "/images/profile-panel-check.jpg", caption: "Panel inspection" },
-  { src: "/images/profile-community-water.jpg", caption: "Solar water pumping" },
-  { src: "/images/profile-roof-carry.jpg", caption: "Module handling on site" },
-  { src: "/images/profile-install-dusk.jpg", caption: "Mounting structure work" },
-  { src: "/images/profile-array-walk.jpg", caption: "Site walk-through" },
-  { src: "/images/solar-rows-sky.jpg", caption: "Commercial grid-tie array" },
-  { src: "/images/hero-solar-farm.jpg", caption: "Utility-scale solar" },
+  { src: "/images/team-roof-rails.jpg", caption: "Mounting rails going up on site" },
+  { src: "/images/technician-aligning-panel.jpg", caption: "Setting a module into place" },
+  { src: "/images/commercial-roof-array.jpg", caption: "Commercial rooftop array" },
+  { src: "/images/water-heater-install.jpg", caption: "Solar water heater installation" },
+  { src: "/images/inverter-battery-bank.jpg", caption: "Hybrid inverter and battery bank" },
+  { src: "/images/residential-rooftop.jpg", caption: "Residential rooftop system" },
+  { src: "/images/solar-pump.jpg", caption: "Solar water pumping" },
+  { src: "/images/station-panels-install.jpg", caption: "Fuel station array" },
+  { src: "/images/control-panel-wiring.jpg", caption: "Control panel wiring" },
+  { src: "/images/finished-array-red-roof.jpg", caption: "Commissioned rooftop array" },
+  { src: "/images/warehouse-roof-array.jpg", caption: "Industrial roof array" },
+  { src: "/images/cctv-monitoring.jpg", caption: "CCTV monitoring at an installation site" },
+  { src: "/images/heater-frame-install.jpg", caption: "Solar water heater mounting frame" },
+  { src: "/images/ground-array-assembly.jpg", caption: "Ground-mount array assembly" },
+  { src: "/images/station-roof-array.jpg", caption: "Grid-tie array at a fuel station" },
+  { src: "/images/pump-control-panel.jpg", caption: "Pump control panel wiring" },
+  { src: "/images/commercial-heater-install.jpg", caption: "Commercial solar water heating" },
+  { src: "/images/lithium-battery-pack.jpg", caption: "Lithium battery storage" },
+  { src: "/images/heater-tube-fitting.jpg", caption: "Fitting evacuated tubes on site" },
+  { src: "/images/evacuated-tube-roof.jpg", caption: "Evacuated-tube collector and PV modules" },
 ];
 
 export const differentiators = [
@@ -313,7 +321,7 @@ export const projects = [
     spec: "5kW System | 10kWh Lithium",
     category: "Residential",
     image:
-      "/images/roof-install-sunset.jpg",
+      "/images/inverter-lithium-wall.jpg",
   },
   {
     title: "Estate Street Lighting",
@@ -329,7 +337,7 @@ export const projects = [
     spec: "20kW Grid-Tie",
     category: "Commercial",
     image:
-      "/images/shell-station.jpg",
+      "/images/fuel-station-canopy.jpg",
   },
   {
     title: "Community Church Hub",
@@ -337,7 +345,7 @@ export const projects = [
     spec: "15kW Backup System",
     category: "Commercial",
     image:
-      "/images/panels-among-trees.jpg",
+      "/images/roof-array-install.jpg",
   },
   {
     title: "Industrial Warehouse Array",
@@ -345,7 +353,7 @@ export const projects = [
     spec: "150kW Peak Output",
     category: "Industrial",
     image:
-      "/images/wind-and-solar.jpg",
+      "/images/warehouse-roof-array.jpg",
   },
   {
     title: "Factory Process Power",
@@ -353,7 +361,7 @@ export const projects = [
     spec: "300kW Ground-Mount",
     category: "Industrial",
     image:
-      "/images/panels-field-clouds.jpg",
+      "/images/red-roof-array.jpg",
   },
 ];
 
@@ -552,7 +560,7 @@ export const products = [
     description:
       "Frameless panels typically cost 5–10% less than traditional framed counterparts due to reduced material and manufacturing costs, though some premium frameless bifacial models command a price premium. Wholesale pricing for standard frameless bifacial panels ranges from $0.45 to $0.65 per watt in 2025.",
     price: "KES 25,000",
-    image: "/images/frameless-panels.jpg",
+    image: "/images/panels-stacked.jpg",
   },
 ];
 

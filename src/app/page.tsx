@@ -28,8 +28,8 @@ export default function HomePage() {
       {/* ---------------- Hero ---------------- */}
       <section className="relative isolate flex min-h-screen flex-col justify-end overflow-hidden pb-6 pt-36">
         <Photo
-          src="/images/hero-solar-farm.jpg"
-          alt="Engineers inspecting a large solar array"
+          src="/images/solar-water-heaters-roof.jpg"
+          alt="Phoenix solar water heaters installed on a rooftop above the Kenyan highlands"
           className="absolute inset-0 -z-10"
           sizes="100vw"
           priority
@@ -69,8 +69,8 @@ export default function HomePage() {
           <div className="relative isolate mt-14 overflow-hidden rounded-[2rem] lg:mt-20">
             {/* Solar plant imagery sits behind the feature panel rather than a flat fill */}
             <Photo
-              src="/images/solar-rows-sky.jpg"
-              alt="Commercial solar array installed by Chagika"
+              src="/images/panel-rows-closeup.jpg"
+              alt="Close view of solar modules installed by Chagika"
               className="absolute inset-0 -z-10"
               sizes="(min-width: 1024px) 80vw, 100vw"
             />
@@ -82,8 +82,8 @@ export default function HomePage() {
                   Cost-Effective Solutions
                 </p>
                 <Photo
-                  src="/images/installer-hands.jpg"
-                  alt="Technicians reviewing a solar installation plan"
+                  src="/images/technician-aligning-panel.jpg"
+                  alt="Technician setting a solar module into place"
                   className="h-full min-h-52 rounded-[1.5rem]"
                   sizes="(min-width: 1024px) 35vw, 100vw"
                 />
@@ -229,7 +229,7 @@ export default function HomePage() {
 
           <div className="grid gap-4 sm:grid-cols-2">
             <Photo
-              src="/images/roof-install-sunset.jpg"
+              src="/images/finished-array-red-roof.jpg"
               alt="Home fitted with a rooftop solar array"
               className="reveal min-h-64 rounded-card sm:min-h-full"
               sizes="(min-width: 640px) 35vw, 100vw"
