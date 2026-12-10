@@ -165,7 +165,7 @@ export const gallery = [
   { src: "/images/station-panels-install.jpg", caption: "Fuel station array" },
   { src: "/images/control-panel-wiring.jpg", caption: "Control panel wiring" },
   { src: "/images/finished-array-red-roof.jpg", caption: "Commissioned rooftop array" },
-  { src: "/images/warehouse-roof-array.jpg", caption: "Industrial roof array" },
+  { src: "/images/school-roof-array.jpg", caption: "School rooftop array" },
   { src: "/images/cctv-monitoring.jpg", caption: "CCTV monitoring at an installation site" },
   { src: "/images/heater-frame-install.jpg", caption: "Solar water heater mounting frame" },
   { src: "/images/ground-array-assembly.jpg", caption: "Ground-mount array assembly" },
@@ -345,7 +345,7 @@ export const projects = [
     spec: "15kW Backup System",
     category: "Commercial",
     image:
-      "/images/roof-array-install.jpg",
+      "/images/ground-array-assembly.jpg",
   },
   {
     title: "Industrial Warehouse Array",
@@ -353,7 +353,7 @@ export const projects = [
     spec: "150kW Peak Output",
     category: "Industrial",
     image:
-      "/images/warehouse-roof-array.jpg",
+      "/images/commercial-roof-array.jpg",
   },
   {
     title: "Factory Process Power",
@@ -361,7 +361,7 @@ export const projects = [
     spec: "300kW Ground-Mount",
     category: "Industrial",
     image:
-      "/images/red-roof-array.jpg",
+      "/images/panels-laid-out.jpg",
   },
 ];
 
@@ -385,7 +385,7 @@ export const featuredProject = {
   title: "Chagika Booths",
   body: "Solar-powered charging stations deployed across Nairobi.",
   href: "/portfolio/chagika",
-  image: "/images/panels-on-grass.jpg",
+  image: "/images/chagika-booth-launch.jpg",
 };
 
 /**
@@ -582,6 +582,134 @@ export const contactServices = [
   "Other Engineering Inquiries",
 ];
 
+/**
+ * Company profile. Copy transcribed from the Chagika Energy company profile
+ * deck (Chagika company profile, 7 Dec 2026, presented by Emmanuel Murunga).
+ * Sector photos are labelled the way that deck labels them.
+ */
+/** The profile deck itself: PDF pages rendered to images, plus the PDF. */
+export const profileDeck = {
+  pages: 21,
+  pagePath: "/profile",
+  pdf: "/chagika-company-profile.pdf",
+  pdfSize: "1.8 MB",
+};
+
+export const companyProfile = {
+  eyebrow: "Company Profile",
+  presenter: "Emmanuel Murunga",
+  since: "2013",
+  heading: "Chagika Energy",
+  tagline: "Powering Kenya's Digital Agenda",
+  intro: {
+    heading: "Understanding solar energy",
+    body: [
+      "Chagika Energy is a renewable energy company based in Kenya, focused on providing reliable, efficient and sustainable solar power solutions for homes and businesses.",
+      "We specialize in the supply and installation of solar energy systems designed to meet the unique energy needs of our customers. Our solutions include solar power installations, backup power systems and battery storage solutions that help customers improve energy reliability, manage electricity costs and embrace clean energy.",
+      "At Chagika Energy, we believe access to dependable energy is essential for comfortable homes, productive businesses and sustainable communities.",
+      "Through professional assessments, tailored system designs and quality installations, we aim to make solar energy accessible, practical and valuable to every customer we serve.",
+    ],
+  },
+  vision:
+    "To become a trusted and leading renewable energy solutions provider in Kenya and beyond, contributing to a future powered by clean, reliable and sustainable energy.",
+  mission:
+    "To provide innovative, dependable and affordable solar energy solutions through quality products, professional installation and customer-focused service.",
+  howItWorks: {
+    heading: "Harnessing the power of the sun",
+    steps: [
+      "Solar panels capture sunlight and convert it into electricity.",
+      "This electricity powers homes and businesses efficiently.",
+      "Excess energy can be stored in batteries or fed into the grid.",
+    ],
+  },
+  offerings: [
+    {
+      title: "Residential solar panel installations",
+      body: "Solar installations designed to power homes, apartments and residential properties — so you can run all your appliances on solar power.",
+    },
+    {
+      title: "Commercial and industrial solar systems",
+      body: "Solar power solutions for offices, shops, hotels, schools, institutions and other commercial facilities.",
+    },
+    {
+      title: "Solar battery storage solutions",
+      body: "Modern battery systems that store solar energy for use when sunlight is unavailable or additional backup is required.",
+    },
+    {
+      title: "Water pump solutions",
+      body: "Solar-powered water pumping designed to help residential apartments, commercial buildings, property developers and institutions reduce the electricity expense of pumping water.",
+    },
+  ],
+  benefits: [
+    {
+      title: "Cuts electricity bills",
+      body: "Generate your own electricity from sunlight and reduce the amount of power you purchase from the grid.",
+    },
+    {
+      title: "Boosts energy independence",
+      body: "With an appropriately sized battery system, you can keep essential appliances and business operations running during power outages.",
+    },
+    {
+      title: "Environmentally friendly",
+      body: "Solar generates electricity without direct greenhouse gas emissions during operation, helping reduce your carbon footprint.",
+    },
+    {
+      title: "Low maintenance, long-term benefits",
+      body: "Solar can help reduce exposure to rising electricity expenses over the lifetime of the system.",
+    },
+    {
+      title: "Improved business productivity",
+      body: "Properly designed solar and backup systems help businesses minimize disruptions caused by unreliable electricity.",
+    },
+    {
+      title: "Increased property appeal",
+      body: "Solar installations make residential and commercial properties more attractive to energy-conscious buyers and tenants.",
+    },
+  ],
+  sectors: [
+    {
+      title: "Residential homes",
+      image: "/images/home-heater-pv.jpg",
+      alt: "Solar water heater and panels going up on a family home",
+    },
+    {
+      title: "Schools",
+      image: "/images/school-roof-array.jpg",
+      alt: "Rooftop array across a school building",
+    },
+    {
+      title: "Healthcare facilities",
+      image: "/images/red-roof-array.jpg",
+      alt: "Technician wiring a rooftop array at a health facility",
+    },
+    {
+      title: "Petrol stations",
+      image: "/images/fuel-station-canopy.jpg",
+      alt: "Solar installation on a petrol station canopy",
+    },
+    {
+      title: "Solar water heating",
+      image: "/images/solar-water-heaters-roof.jpg",
+      alt: "Three solar water heaters installed on a roof",
+    },
+    {
+      title: "Water heaters and pumps",
+      image: "/images/water-tower-array.jpg",
+      alt: "Solar array mounted above water storage tanks",
+    },
+    {
+      title: "Backup and power storage",
+      image: "/images/inverter-battery-bank.jpg",
+      alt: "Hybrid inverter above a battery bank",
+    },
+    {
+      title: "Chagika solar booths",
+      image: "/images/chagika-booth-launch.jpg",
+      alt: "Chagika solar-powered phone charging booth at its launch",
+    },
+  ],
+};
+
 export const nav = {
   solutions: [
     { label: "Residential Solar", href: "/residential" },
@@ -591,6 +719,7 @@ export const nav = {
   ],
   company: [
     { label: "About Us", href: "/about" },
+    { label: "Company Profile", href: "/profile" },
     { label: "The Team", href: "/team" },
     { label: "Our Portfolio", href: "/portfolio" },
     { label: "News", href: "/news" },

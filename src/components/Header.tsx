@@ -11,6 +11,7 @@ import { ArrowButton } from "./ui";
 const primary = [
   { label: "Home", href: "/" },
   { label: "About Us", href: "/about" },
+  { label: "Profile", href: "/profile" },
   { label: "Projects", href: "/portfolio" },
   { label: "Shop", href: "/shop" },
   { label: "News", href: "/news" },

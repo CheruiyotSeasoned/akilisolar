@@ -13,6 +13,7 @@ const routes: Entry[] = [
   ["/shop", 0.8, "monthly"],
   ["/portfolio", 0.8, "monthly"],
   ["/portfolio/chagika", 0.7, "monthly"],
+  ["/profile", 0.8, "monthly"],
   ["/about", 0.7, "monthly"],
   ["/contact", 0.7, "yearly"],
   ["/news", 0.6, "weekly"],

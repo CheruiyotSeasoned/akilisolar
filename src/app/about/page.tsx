@@ -51,7 +51,7 @@ export default function AboutPage() {
   return (
     <>
       <PageHero
-        eyebrow="Company Profile"
+        eyebrow="About Chagika"
         title="Driving the Solar"
         accent="Revolution in Kenya."
         intro={company.description}
