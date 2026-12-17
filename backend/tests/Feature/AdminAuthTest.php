@@ -145,6 +145,16 @@ class AdminAuthTest extends TestCase
         ];
     }
 
+    public function test_a_browser_that_does_not_ask_for_json_still_gets_a_clean_401(): void
+    {
+        // There is no login page to redirect to — this app is an API. Asking
+        // for HTML must still produce 401 JSON rather than a 500.
+        $response = $this->get('/api/v1/admin/products', ['Accept' => 'text/html']);
+
+        $response->assertUnauthorized();
+        $this->assertStringStartsWith('application/json', $response->headers->get('Content-Type'));
+    }
+
     #[DataProvider('adminOnlyEndpoints')]
     public function test_editors_are_kept_out_of_the_admin_only_endpoints(string $method, string $uri): void
     {
