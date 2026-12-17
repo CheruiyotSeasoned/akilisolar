@@ -18,6 +18,13 @@ export const keywords = [
   "commercial solar Kenya",
   "residential solar Kenya",
   "solar financing Kenya",
+  "solar cold room Kenya",
+  "cold storage for markets Kenya",
+  "power backup Kenya",
+  "Itel Power Go",
+  "Itel Power Tanks",
+  "solar fridge Kenya",
+  "solar freezer Kenya",
   "Chagika",
 ];
 

@@ -1,7 +1,11 @@
 node_modules
 .next
 out
-.env*.local
 .DS_Store
 *.tsbuildinfo
 next-env.d.ts
+.vercel
+
+# Local env files, but keep the committed template.
+.env*
+!.env.example

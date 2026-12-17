@@ -8,6 +8,27 @@ All site copy was carried over from the previous site at
 Edit that file to change wording, stats, team members, projects or navigation —
 the pages read from it.
 
+## Two halves
+
+```
+src/app/(site)    the public website      → Vercel, www.chagika.co.ke
+src/app/admin     the content admin       → Vercel, www.chagika.co.ke/admin
+backend/          the Laravel JSON API    → api.chagika.akilinova.co.ke
+```
+
+Everything a person looks at is in this codebase, on one design system and one
+deploy. [`backend/`](backend/) is a JSON API with no screens of its own; it owns
+the content and the enquiries, and it is deployed separately. See
+[`backend/README.md`](backend/README.md).
+
+The admin at [`/admin`](src/app/admin) signs in against that API and keeps the
+token in an httpOnly cookie. Every call to the API is made by this app's server,
+so the token never reaches the browser — which is also why the admin needs no
+CORS entry on the API.
+
+Page content still comes from `content.ts`; the CMS is seeded from exactly that
+copy, so the two agree, and sections can move to the API one at a time.
+
 ## Running it
 
 ```bash
@@ -17,6 +38,17 @@ npm run build    # production build
 npm start        # serve the production build
 ```
 
+### Environment
+
+| Variable | Purpose |
+| --- | --- |
+| `NEXT_PUBLIC_SITE_URL` | Overrides the canonical host. Defaults to `https://www.chagika.co.ke`. |
+| `CMS_URL` | The [API](backend/) origin, read on the server only — the admin at `/admin` needs it. Unset, the admin shows a setup notice. |
+| `NEXT_PUBLIC_CMS_URL` | The same API as the browser sees it. Only the public contact and survey forms use it; unset, those forms post nowhere. |
+
+Copy [`.env.example`](.env.example) to `.env.local` to work locally. On Vercel
+all three are set for production, preview and development.
+
 ## Routes
 
 | Route | Page |
@@ -25,6 +57,9 @@ npm start        # serve the production build
 | `/about` | About, mission and vision |
 | `/residential` | Residential solar |
 | `/commercial` | Commercial, industrial and water pumping |
+| `/cold-rooms` | Chagika cold rooms and market storage |
+| `/power-backup` | Backup power — Itel Power Go and Itel Power Tanks |
+| `/appliances` | Solar appliances — fridges, freezers and more |
 | `/financing` | KCB financing + loan calculator |
 | `/portfolio` | Projects, filterable by category |
 | `/portfolio/chagika` | Chagika Booths project detail + launch video |
@@ -34,7 +69,8 @@ npm start        # serve the production build
 | `/contact` | Contact details and survey request form |
 | `/career` | Open roles |
 | `/policy`, `/terms` | Legal |
-| `/login` | Client portal sign-in |
+| `/login` | Client portal sign-in (marketing mock-up, not the admin) |
+| `/admin` | The content admin — sign in at `/admin/login` |
 
 ## Design system
 
@@ -99,15 +135,41 @@ The Chagika launch video is embedded from YouTube via
 - **Contact email.** The site lives at `www.chagika.co.ke`, but the contact email
   carried over from the old site is still `info@akilinova.co.ke` (in
   [`src/lib/content.ts`](src/lib/content.ts)). Update it once a Chagika mailbox exists.
-- **Forms are markup only.** The contact, newsletter and portal login forms have
-  no submit handler or backend wired up yet.
+- **The forms are live.** The contact form and
+  the survey dialog post to the CMS's `/api/v1/enquiries` endpoint, and the
+  submissions appear under Enquiries in the admin. Without `NEXT_PUBLIC_CMS_URL`
+  there is nowhere to send them: the survey dialog still hands off to WhatsApp
+  exactly as before, and the contact form says plainly that it is not connected
+  rather than pretending to have sent the message. The newsletter and portal
+  login forms are still markup only.
 - **Legal copy is placeholder.** `/policy` and `/terms` are drafted templates and
   need review by counsel.
 - **The loan calculator is indicative.** It uses the standard amortising formula
   at the published 13.5% p.a.; at KES 500,000 over 36 months it returns
   KES 16,967.64/month, matching the figure quoted on the previous site.
-- **Photography is stock.** Replace the files in `public/images/` with real
-  installation photos.
+- **Five product pictures are deliberately missing.** Every battery photograph
+  in `public/images/` carries another manufacturer's branding (solarmust, SRNE,
+  felicitysolar), so using one as the picture of an *Itel Power Go* would
+  misrepresent the product. The product cards instead point at filenames that do
+  not exist yet, which `Photo` renders as the brand gradient. Drop the real
+  photographs in at these exact paths and they appear with no code change:
+
+  | File to add | Used by |
+  | --- | --- |
+  | `public/images/product-chagika-cold-room.jpg` | Chagika Market Cold Room |
+  | `public/images/product-itel-power-go.jpg` | Itel Power Go (shop card + `/power-backup`) |
+  | `public/images/product-itel-power-tanks.jpg` | Itel Power Tanks (shop card + `/power-backup`) |
+  | `public/images/product-solar-chest-freezer.jpg` | Solar Chest Freezer |
+  | `public/images/product-solar-fridge.jpg` | Solar Fridge |
+
+  Page heroes and solution cards still use the existing installation
+  photography, which is contextual background rather than a claim about a
+  particular product.
+- **The new product lines carry no prices or specifications.** Cold rooms,
+  the Itel Power ranges and the solar appliances all read "Price on request",
+  and the copy deliberately avoids quoting capacities, run-times or
+  temperatures, because none were supplied. Add the real figures in the CMS
+  (Shop products) once sales confirm them.
 - **Verify the Chagika details.** The facts on `/portfolio/chagika` (launch date,
   first site, six seats, triangular solar roof, sockets beneath the seats, the
   Uhuru Park expansion line) come from press coverage of the launch, not from

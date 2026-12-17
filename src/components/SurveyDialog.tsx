@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { company, surveyOptions } from "@/lib/content";
+import { recordEnquiry } from "@/lib/enquiries";
 
 export const OPEN_SURVEY_EVENT = "chagika:open-survey";
 
@@ -65,17 +66,29 @@ export default function SurveyDialog() {
     event.preventDefault();
     const form = new FormData(event.currentTarget);
 
-    const message = buildMessage({
+    const details = {
       name: String(form.get("name") ?? ""),
       phone: String(form.get("phone") ?? ""),
       location: String(form.get("location") ?? ""),
       interest: String(form.get("interest") ?? ""),
       notes: String(form.get("notes") ?? ""),
+    };
+
+    // Log it in the CMS so the team has a record even if the visitor never
+    // presses send in WhatsApp. Deliberately not awaited: the WhatsApp hand-off
+    // below must happen inside the click, or the browser blocks the popup.
+    void recordEnquiry({
+      name: details.name,
+      phone: details.phone,
+      location: details.location,
+      service: details.interest,
+      message: details.notes,
+      source: "survey-dialog",
     });
 
     const to = company.phoneHref.replace(/\D/g, "");
     window.open(
-      `https://wa.me/${to}?text=${encodeURIComponent(message)}`,
+      `https://wa.me/${to}?text=${encodeURIComponent(buildMessage(details))}`,
       "_blank",
       "noopener,noreferrer",
     );

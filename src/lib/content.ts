@@ -74,6 +74,33 @@ export const solutions = [
       "/images/solar-pump.jpg",
   },
   {
+    slug: "cold-rooms",
+    title: "Cold Rooms & Market Storage",
+    blurb:
+      "Solar-powered cold storage for markets, farms and traders, so stock keeps and prices hold.",
+    href: "/cold-rooms",
+    image:
+      "/images/agri-seedlings.jpg",
+  },
+  {
+    slug: "power-backup",
+    title: "Power Backup & Batteries",
+    blurb:
+      "Itel Power Go and Itel Power Tanks — backup storage that keeps the essentials running.",
+    href: "/power-backup",
+    image:
+      "/images/lithium-battery-pack.jpg",
+  },
+  {
+    slug: "appliances",
+    title: "Solar Appliances",
+    blurb:
+      "Fridges, freezers and everyday appliances specified to run on a solar system.",
+    href: "/appliances",
+    image:
+      "/images/inverter-lithium-wall.jpg",
+  },
+  {
     slug: "maintenance",
     title: "Operation & Upkeep",
     blurb: "Long-term monitoring and maintenance that protects your yield.",
@@ -542,6 +569,18 @@ export const shopCategories = [
     title: "Solar Water Pumping",
     body: "Pumps, controllers and irrigation kits for farms and greenhouses.",
   },
+  {
+    title: "Cold Rooms & Storage",
+    body: "Walk-in cold rooms, market storage units and the solar that runs them.",
+  },
+  {
+    title: "Power Backup & Batteries",
+    body: "Itel Power Go and Itel Power Tanks, plus lithium storage for whole-house backup.",
+  },
+  {
+    title: "Solar Appliances",
+    body: "DC and low-draw fridges, chest freezers, fans, TVs and lighting.",
+  },
 ];
 
 export const shopFeatured = {
@@ -562,6 +601,56 @@ export const products = [
     price: "KES 25,000",
     image: "/images/panels-stacked.jpg",
   },
+  {
+    slug: "chagika-market-cold-room",
+    name: "Chagika Market Cold Room",
+    category: "Cold Storage",
+    variant: "Walk-in, solar-powered",
+    description:
+      "A walk-in cold room built from insulated panels and run off its own solar array and battery bank, so it holds temperature through the night and through a KPLC outage. Sized on survey against your daily volume and the temperature your produce needs — from a single trader's lock-up to a shared cold room serving a whole market.",
+    price: "Price on request",
+    image: "/images/product-chagika-cold-room.jpg",
+  },
+  {
+    slug: "itel-power-go",
+    name: "Itel Power Go",
+    category: "Power Backup",
+    variant: "Portable backup station",
+    description:
+      "Portable backup power for the essentials — lights, phones, a router, a laptop and a small TV. Charges from mains or from a solar panel, and carries from room to room, so a kiosk, a bedsitter or a home office keeps working when the grid drops.",
+    price: "Price on request",
+    image: "/images/product-itel-power-go.jpg",
+  },
+  {
+    slug: "itel-power-tanks",
+    name: "Itel Power Tanks",
+    category: "Power Backup",
+    variant: "Fixed storage bank",
+    description:
+      "Larger fixed storage for whole-house and small-business backup, and the natural pairing for a rooftop array: solar charges the tank through the day and the tank carries the evening. Installed, wired and commissioned by our engineers.",
+    price: "Price on request",
+    image: "/images/product-itel-power-tanks.jpg",
+  },
+  {
+    slug: "solar-chest-freezer",
+    name: "Solar Chest Freezer",
+    category: "Solar Appliances",
+    variant: "DC / low-draw",
+    description:
+      "A chest freezer specified to run on solar rather than retrofitted to it — heavier insulation and a DC or low-draw compressor, so it holds frozen stock on a far smaller array and battery than an ordinary freezer would need. Suits butcheries, fishmongers, bars and shops.",
+    price: "Price on request",
+    image: "/images/product-solar-chest-freezer.jpg",
+  },
+  {
+    slug: "solar-fridge",
+    name: "Solar Fridge",
+    category: "Solar Appliances",
+    variant: "DC / low-draw",
+    description:
+      "A household and shop fridge built for solar supply. An ordinary fridge is one of the heaviest loads in a solar home because it cycles all night; a DC fridge cuts that draw so your storage goes further and nothing is lost to a long outage.",
+    price: "Price on request",
+    image: "/images/product-solar-fridge.jpg",
+  },
 ];
 
 /** Options for the "System Interest" dropdown in the survey request dialog. */
@@ -571,6 +660,9 @@ export const surveyOptions = [
   "Hybrid System (Backup + Savings)",
   "Solar Water Pumping",
   "Commercial / Industrial System",
+  "Cold Room / Market Storage",
+  "Power Backup (Itel Power Go / Power Tanks)",
+  "Solar Appliances (Fridge / Freezer)",
   "Maintenance & Upkeep",
   "Not sure yet — please advise",
 ];
@@ -710,12 +802,237 @@ export const companyProfile = {
   ],
 };
 
+/* ------------------------------------------------------------------ *
+ * Cold rooms & market storage
+ * ------------------------------------------------------------------ */
+export const coldRooms = {
+  eyebrow: "Cold Chain",
+  heading: "Chagika Cold Rooms",
+  tagline: "Solar-powered cold storage for markets, farms and traders.",
+  intro:
+    "Produce that cannot be kept cold has to be sold the same day, at whatever price the market offers that evening. Chagika designs, builds and installs solar-powered cold rooms and storage units for open-air markets, farms, fish landing sites and individual traders — so stock keeps, prices hold, and far less of the harvest ends up thrown away.",
+  image: "/images/agri-seedlings.jpg",
+  benefits: [
+    {
+      title: "Less Thrown Away",
+      body: "Post-harvest loss is the quiet cost in every market. Cold storage extends the life of fruit, vegetables, fish and dairy from hours to days.",
+    },
+    {
+      title: "Sell On Your Terms",
+      body: "Hold stock through a soft market instead of dumping it at closing time, and sell when the price has recovered.",
+    },
+    {
+      title: "Runs On Solar",
+      body: "Each room carries its own array and battery bank, so it holds temperature overnight and through a KPLC outage — and where the grid is weak or absent, it works anyway.",
+    },
+    {
+      title: "No Monthly Power Bill",
+      body: "Refrigeration is a heavy, constant load. Running it from the sun takes the largest recurring cost out of cold storage altogether.",
+    },
+    {
+      title: "Shared Market Storage",
+      body: "A single room can be built as shared storage for a market association, with traders paying per crate per day rather than buying a unit each.",
+    },
+    {
+      title: "Serviced, Not Just Sold",
+      body: "Insulated-panel build, monitored temperature and a service contract, so the room is still holding its setpoint in year five.",
+    },
+  ],
+  useCases: [
+    {
+      title: "Fruit & Vegetable Markets",
+      body: "Shared cold rooms at market level, so traders can carry stock overnight instead of clearing it at a loss.",
+    },
+    {
+      title: "Fish Landing Sites",
+      body: "Chilled storage and ice at the landing site, where the loss between catch and sale is steepest.",
+    },
+    {
+      title: "Dairy Collection",
+      body: "Milk cooling at the collection point, protecting quality on the way to the processor.",
+    },
+    {
+      title: "Butcheries & Meat Traders",
+      body: "Freezer rooms and chillers sized for daily carcass volume rather than a domestic appliance pressed into service.",
+    },
+    {
+      title: "Horticulture & Flowers",
+      body: "Pre-cooling and cold holding for growers supplying packhouses and the export chain.",
+    },
+    {
+      title: "Clinics & Pharmacies",
+      body: "Reliable cold chain for vaccines and medicines, with the battery sized so temperature never depends on the grid.",
+    },
+  ],
+  steps: [
+    {
+      title: "Survey & Volume Assessment",
+      body: "We measure the site, your daily throughput and the temperature your produce actually needs.",
+    },
+    {
+      title: "Design & Sizing",
+      body: "Room size, insulation, refrigeration capacity, array and battery are sized together as one system.",
+    },
+    {
+      title: "Build & Install",
+      body: "Insulated panels, refrigeration plant, solar array and storage installed and wired by our own engineers.",
+    },
+    {
+      title: "Commission & Hand Over",
+      body: "Pull-down tested against setpoint and handed over with training for whoever runs it day to day.",
+    },
+    {
+      title: "Service & Monitoring",
+      body: "Scheduled servicing and temperature monitoring, so a fault is caught before the stock is.",
+    },
+  ],
+  note:
+    "Rooms are sized on survey — from a single trader's lock-up to a shared cold room serving a whole market. Talk to us with your daily volumes and we will come back with a specification and a price.",
+};
+
+/* ------------------------------------------------------------------ *
+ * Power backup & batteries — the Itel Power ranges
+ * ------------------------------------------------------------------ */
+export const powerBackup = {
+  eyebrow: "Power Backup",
+  heading: "Backup Power & Batteries",
+  tagline: "Keep the lights, the fridge and the Wi-Fi on when the grid goes down.",
+  intro:
+    "A blackout costs more than the inconvenience: it is the stock that spoils, the shift that stops and the shop that closes early. Chagika supplies and installs backup storage across two Itel Power ranges — portable units for the essentials and fixed banks for whole-house and business backup — either standalone, or charged from a solar array so the sun pays for the evening.",
+  image: "/images/lithium-battery-pack.jpg",
+  ranges: [
+    {
+      slug: "itel-power-go",
+      name: "Itel Power Go",
+      kicker: "Portable",
+      summary:
+        "Portable backup for the essentials — lights, phones, a router, a laptop and a small TV.",
+      body: "Power Go is the unit you carry to where the power is needed. It charges from mains or from a solar panel, and runs the small loads that actually matter during an outage: lighting, phone and laptop charging, the router, a fan and a small television. No fuel, no fumes and no rewiring — it plugs in and works, which makes it the sensible answer where a generator is overkill and a candle is not an answer at all.",
+      bestFor: [
+        "Homes, apartments and bedsitters",
+        "Shops, kiosks and salons",
+        "Home offices and study desks",
+        "Sites waiting on a grid connection",
+      ],
+      image: "/images/product-itel-power-go.jpg",
+    },
+    {
+      slug: "itel-power-tanks",
+      name: "Itel Power Tanks",
+      kicker: "Fixed Storage",
+      summary:
+        "Larger fixed storage for whole-house and business backup, and the natural pairing for a solar array.",
+      body: "Power Tanks are installed rather than carried: a fixed bank wired into the building through an inverter, sized to carry real household or business load through an outage. Paired with a rooftop array they become the other half of a solar system — charging through the day from your own generation and carrying the evening peak, which is exactly when grid power is dearest and least reliable. Our engineers size, install, wire and commission the whole chain.",
+      bestFor: [
+        "Whole-house backup",
+        "Offices, clinics and institutions",
+        "Shops and small manufacturing",
+        "Pairing with a new or existing solar array",
+      ],
+      image: "/images/product-itel-power-tanks.jpg",
+    },
+  ],
+  reasons: [
+    {
+      title: "Sized To Your Load",
+      body: "We work from your actual appliances and run-time, not a shelf label, so the unit you buy covers what you need it to cover.",
+    },
+    {
+      title: "Solar-Ready",
+      body: "Every range can be charged from a panel or a full array, so backup becomes generation rather than a stopgap.",
+    },
+    {
+      title: "Installed & Commissioned",
+      body: "Fixed banks are wired and commissioned by our engineers, with the transfer arrangement set up properly.",
+    },
+    {
+      title: "Quiet And Clean",
+      body: "No fuel to buy, nothing to refill, no exhaust and no noise — in a shop or a bedroom that matters.",
+    },
+    {
+      title: "Financing Available",
+      body: "Backup and storage can be bundled into a KCB-financed solar package at 13.5% p.a.",
+    },
+    {
+      title: "Serviced Locally",
+      body: "Supported from Nairobi, with service and replacement handled here rather than across a border.",
+    },
+  ],
+  note:
+    "Capacities, run-times and pricing are quoted per unit against your load list — send us the appliances you need covered and for how long, and we will specify the range and size that fits.",
+};
+
+/* ------------------------------------------------------------------ *
+ * Solar appliances
+ * ------------------------------------------------------------------ */
+export const appliances = {
+  eyebrow: "Solar Appliances",
+  heading: "Appliances That Run On Sun",
+  tagline: "Fridges, freezers and everyday appliances specified for solar.",
+  intro:
+    "The appliance decides the size of the system. An ordinary fridge cycles all night and is often the single heaviest load in a solar home, which is why it is usually cheaper to buy the right fridge than to buy the extra panels and batteries an inefficient one demands. Chagika supplies DC and low-draw appliances specified to run on solar from the start — and sizes the array and storage around them.",
+  image: "/images/inverter-lithium-wall.jpg",
+  categories: [
+    {
+      title: "Solar Fridges",
+      body: "Household and shop fridges with DC or low-draw compressors and heavier insulation, so they hold temperature on a fraction of the storage an ordinary fridge needs.",
+    },
+    {
+      title: "Chest Freezers",
+      body: "Solar chest freezers for butcheries, fishmongers, bars and shops — frozen stock held through the night and through an outage.",
+    },
+    {
+      title: "Combined Fridge-Freezers",
+      body: "Dual-compartment units for households that want fresh and frozen storage from one appliance and one load.",
+    },
+    {
+      title: "Display Coolers",
+      body: "Glass-front coolers for shops and bars, specified so the solar bill does not undo the drinks margin.",
+    },
+    {
+      title: "Fans & Air Circulation",
+      body: "DC ceiling and standing fans that run for hours off a small battery, instead of the mains fans that drain one.",
+    },
+    {
+      title: "Solar Televisions",
+      body: "Low-draw televisions and decoders that keep the evening normal through an outage rather than ending it.",
+    },
+    {
+      title: "LED Lighting",
+      body: "Interior, security and street lighting specified for solar supply, including standalone solar floodlights.",
+    },
+    {
+      title: "Water Pumps",
+      body: "Solar pumps and controllers for boreholes, tanks and irrigation — pumping while the sun is up, storing water instead of electricity.",
+    },
+  ],
+  advice: [
+    {
+      title: "Buy The Appliance First",
+      body: "A more efficient fridge or freezer very often costs less than the extra panels and batteries a cheap one would force you to buy.",
+    },
+    {
+      title: "DC Where It Pays",
+      body: "Running an appliance directly on DC skips the inverter losses entirely — worth it on the loads that run around the clock.",
+    },
+    {
+      title: "Matched To Your System",
+      body: "We check every appliance against your existing array, inverter and storage before quoting, so nothing is sold into a system that cannot carry it.",
+    },
+  ],
+  note:
+    "Models, capacities and pricing are quoted per appliance against current stock — tell us what you need to run and we will come back with the options and prices.",
+};
+
 export const nav = {
   solutions: [
     { label: "Residential Solar", href: "/residential" },
     { label: "Commercial Systems", href: "/commercial" },
     { label: "KCB Financing", href: "/financing" },
     { label: "Solar Water Pumping", href: "/commercial" },
+    { label: "Cold Rooms & Storage", href: "/cold-rooms" },
+    { label: "Power Backup & Batteries", href: "/power-backup" },
+    { label: "Solar Appliances", href: "/appliances" },
   ],
   company: [
     { label: "About Us", href: "/about" },
